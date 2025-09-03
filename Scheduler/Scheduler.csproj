@@ -1,0 +1,20 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Library</OutputType>
+    <TargetFramework>netcoreapp3.0</TargetFramework>
+    <ApplicationIcon />
+    <StartupObject />
+    <ReleaseVersion>1.0</ReleaseVersion>
+    <RootNamespace>DiScribe.Scheduler</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Graph.Auth" Version="1.0.0-preview.2" />
+    <PackageReference Include="TaskScheduler" Version="2.8.17" />
+  </ItemGroup>
+
+  <ItemGroup>
+      <ProjectReference Include="..\MeetingManager\MeetingManager.csproj" />
+  </ItemGroup>
+</Project>
